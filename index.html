@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Enchanted Café — a magical little corner for coffee, desserts and curious minds.">
+  <title>The Enchanted Café | A Little Taste of Magic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement"><span>✦</span> A little magic is brewing. Come in, stay awhile. <span>✦</span></div>
+  <header class="header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="The Enchanted Café home">
+        <span class="brand-emblem"><i class="fa-solid fa-moon"></i></span>
+        <span class="brand-name">THE ENCHANTED <b>CAFÉ</b></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+      <ul class="nav-links" id="navLinks">
+        <li><a class="nav-link active" href="#home">Home</a></li>
+        <li><a class="nav-link" href="#story">Our Story</a></li>
+        <li class="dropdown" id="menuDropdown">
+          <button class="dropdown-toggle" id="menuDropdownToggle" aria-expanded="false">The Menu <i class="fa-solid fa-chevron-down"></i></button>
+          <ul class="dropdown-menu">
+            <li><a href="#menu">Signature Brews</a></li>
+            <li><a href="#menu">Sweet Enchantments</a></li>
+            <li><a href="#menu">Little Bites</a></li>
+          </ul>
+        </li>
+        <li><a class="nav-link" href="#experience">The Experience</a></li>
+        <li><a class="nav-link nav-contact" href="#contact">Find Us <i class="fa-solid fa-arrow-up-right-from-square"></i></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="floating-star star-one">✧</div><div class="floating-star star-two">✦</div><div class="floating-star star-three">✧</div>
+      <div class="container hero-content">
+        <p class="hero-kicker"><span></span> YOUR EVERYDAY ESCAPE <span></span></p>
+        <h1>Somewhere<br>between <em>coffee</em><br>and <em>magic.</em></h1>
+        <p class="hero-description">Step into a world of warm welcomes, curious flavours and a little everyday wonder. Your favourite corner of the magical world is waiting.</p>
+        <div class="hero-buttons">
+          <a href="#menu" class="btn btn-gold">Discover the Menu <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="#story" class="hero-secondary">Our little story <span>↗</span></a>
+        </div>
+        <div class="hero-footnote"><i class="fa-solid fa-wand-magic-sparkles"></i> Freshly brewed. Lovingly enchanted.</div>
+      </div>
+      <a class="scroll-cue" href="#story"><span></span> SCROLL TO EXPLORE</a>
+      <div class="hero-side-note">EST. IN A WORLD OF WONDER · OPEN EVERY DAY</div>
+    </section>
+
+    <section class="intro section-pad" id="story">
+      <div class="container intro-grid">
+        <div class="intro-visual">
+          <div class="photo-frame">
+            <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=900&q=85" alt="Warmly lit café counter with freshly prepared coffee">
+            <div class="photo-stamp"><span>MADE WITH</span><b>♥</b><span>A LITTLE MAGIC</span></div>
+          </div>
+          <div class="tiny-caption">A PLACE TO PAUSE · A PLACE TO BELONG</div>
+        </div>
+        <div class="intro-copy">
+          <p class="eyebrow">A WARM WELCOME, ALWAYS</p>
+          <h2>Not just a café.<br><em>A little world of its own.</em></h2>
+          <p class="body-copy">Tucked away from the rush of everyday life, The Enchanted Café is made for slow mornings, long conversations and one-more-bite desserts. Think cosy corners, shelves full of stories and drinks that feel like a hug.</p>
+          <p class="body-copy">Whether you're here to study, catch up with friends or simply enjoy a quiet cup, there's a seat waiting just for you.</p>
+          <a class="underlined-link" href="#experience">Step inside <i class="fa-solid fa-arrow-right"></i></a>
+          <div class="signature">With warmth & wonder <span>✦</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">A MENU FULL OF WONDER</p>
+          <h2>Choose your <em>enchantment.</em></h2>
+          <p>Comforting classics, curious creations and sweet little moments.</p>
+        </div>
+        <div class="menu-tabs" role="group" aria-label="Filter menu items">
+          <button class="tab active" data-filter="all">All delights</button>
+          <button class="tab" data-filter="drinks">Magical brews</button>
+          <button class="tab" data-filter="desserts">Sweet treats</button>
+          <button class="tab" data-filter="bites">Little bites</button>
+        </div>
+        <div class="menu-grid" id="menuGrid">
+          <article class="menu-card" data-category="drinks">
+            <div class="menu-image image-butter"><span class="menu-tag">HOUSE FAVOURITE</span><span class="food-emoji">🥛</span></div>
+            <div class="menu-info"><div class="menu-title"><h3>Butterscotch Cloud</h3><span>₹220</span></div><p>A creamy, caramel-kissed chilled delight with a cloud of foam.</p><span class="menu-category">MAGICAL BREW</span></div>
+          </article>
+          <article class="menu-card" data-category="drinks">
+            <div class="menu-image image-latte"><span class="food-emoji">☕</span></div>
+            <div class="menu-info"><div class="menu-title"><h3>Midnight Mocha</h3><span>₹190</span></div><p>Rich espresso meets dark chocolate in a comforting cup.</p><span class="menu-category">MAGICAL BREW</span></div>
+          </article>
+          <article class="menu-card" data-category="desserts">
+            <div class="menu-image image-cake"><span class="food-emoji">🍰</span></div>
+            <div class="menu-info"><div class="menu-title"><h3>Forbidden Forest Cake</h3><span>₹260</span></div><p>Deep chocolate layers with a soft, velvety centre.</p><span class="menu-category">SWEET TREAT</span></div>
+          </article>
+          <article class="menu-card" data-category="desserts">
+            <div class="menu-image image-tart"><span class="food-emoji">🥧</span></div>
+            <div class="menu-info"><div class="menu-title"><h3>Golden Snitch Tart</h3><span>₹180</span></div><p>A golden, buttery tart with a bright seasonal filling.</p><span class="menu-category">SWEET TREAT</span></div>
+          </article>
+          <article class="menu-card" data-category="bites">
+            <div class="menu-image image-sandwich"><span class="food-emoji">🥪</span></div>
+            <div class="menu-info"><div class="menu-title"><h3>Hogsmeade Toastie</h3><span>₹210</span></div><p>Toasted sourdough with melted cheese and garden herbs.</p><span class="menu-category">LITTLE BITE</span></div>
+          </article>
+          <article class="menu-card" data-category="drinks">
+            <div class="menu-image image-tea"><span class="food-emoji">🫖</span></div>
+            <div class="menu-info"><div class="menu-title"><h3>Enchanted Earl Grey</h3><span>₹150</span></div><p>Fragrant bergamot tea, best enjoyed slowly.</p><span class="menu-category">MAGICAL BREW</span></div>
+          </article>
+        </div>
+        <p class="menu-note">✦ Menu prices are sample prices for this concept website.</p>
+      </div>
+    </section>
+
+    <section class="experience section-pad" id="experience">
+      <div class="container experience-inner">
+        <div class="experience-copy">
+          <p class="eyebrow">MORE THAN A CUP</p>
+          <h2>Stay for the coffee.<br><em>Fall for the feeling.</em></h2>
+          <p>Settle into a cosy reading nook, celebrate a birthday with your favourite people or find your new weekend ritual. Every visit has room for a little wonder.</p>
+          <a href="#contact" class="btn btn-gold">Plan Your Visit <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="experience-list">
+          <div class="experience-item"><span class="experience-icon">✧</span><div><h3>Cosy reading corners</h3><p>Find a quiet seat and get lost in a good story.</p></div><span class="item-number">01</span></div>
+          <div class="experience-item"><span class="experience-icon">☾</span><div><h3>Friends & celebrations</h3><p>Make ordinary days feel a little more special.</p></div><span class="item-number">02</span></div>
+          <div class="experience-item"><span class="experience-icon">✦</span><div><h3>Seasonal specials</h3><p>Discover new flavours with every changing season.</p></div><span class="item-number">03</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-section">
+      <div class="container quote-content"><span class="quote-mark">“</span><blockquote>Happiness can be found, even in the smallest cup of coffee.</blockquote><p>— THE ENCHANTED CAFÉ</p><span class="quote-stars">✧ &nbsp; ✦ &nbsp; ✧</span></div>
+    </section>
+
+    <section class="visit-section section-pad" id="contact">
+      <div class="container visit-grid">
+        <div><p class="eyebrow">YOUR TABLE IS WAITING</p><h2>Come on in.<br><em>Stay a little.</em></h2><p class="body-copy">Bring a friend, bring a book, or just bring yourself. There's always something brewing.</p></div>
+        <div class="visit-card">
+          <div class="visit-row"><i class="fa-regular fa-clock"></i><div><b>Opening hours</b><span>Every day · 10:00 AM – 10:00 PM</span></div></div>
+          <div class="visit-row"><i class="fa-solid fa-location-dot"></i><div><b>Find our little corner</b><span>12 Wizard Lane, Salem, Tamil Nadu</span></div></div>
+          <div class="visit-row"><i class="fa-regular fa-envelope"></i><div><b>Say hello</b><span>hello@theenchantedcafe.example</span></div></div>
+          <a class="btn btn-gold visit-button" href="mailto:hello@theenchantedcafe.example">Get in touch <i class="fa-solid fa-arrow-right"></i></a>
+          <p class="sample-note">Fictional café concept · Address and contact details are placeholders.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-main">
+      <a class="brand footer-brand" href="#home"><span class="brand-emblem"><i class="fa-solid fa-moon"></i></span><span class="brand-name">THE ENCHANTED <b>CAFÉ</b></span></a>
+      <p>Good coffee. Good company. A little bit of magic.</p>
+      <div class="socials"><a href="#contact" aria-label="Email"><i class="fa-regular fa-envelope"></i></a><a href="#home" aria-label="Back to top"><i class="fa-brands fa-instagram"></i></a></div>
+    </div>
+    <div class="container footer-bottom"><span>Copyright © 2025 The Enchanted Café. All rights reserved.</span><div><a href="#contact">Privacy Policy</a><a href="#contact">Terms</a><a href="#contact">Contact</a></div></div>
+    <p class="fan-note">An independently imagined wizard-inspired café concept. Not affiliated with or endorsed by any book, film or franchise.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
